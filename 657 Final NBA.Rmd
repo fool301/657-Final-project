@@ -103,8 +103,10 @@ gmm_search$bic - max(gmm_search$BIC[1, ], na.rm = TRUE)
 
 ## Model fit table (as in lectures 10-11)
 
-mclust reports BIC with the sign flipped (higher = better). The table below
-uses the lecture/Mplus convention: BIC = -2LL + k ln(n), so **lower is better**.
+**NOTE mclust reports BIC with the sign flipped (higher = better).  ##Why does it do this
+
+
+BIC = -2LL + k ln(n), so **lower is better**.
 Entropy near 1 means people are classified cleanly.
 
 ```{r}
