@@ -326,10 +326,8 @@ for (g in names(pos_fits)) {
 }
 ```
 
-# Poster figures
+# Poster figures made prettier
 
-These chunks redraw the nine charts on the poster. Knitting saves each one as
-a PNG in the `poster_figs/` folder (file names come from the chunk labels).
 
 ```{r fig-setup}
 knitr::opts_chunk$set(fig.path = "poster_figs/", dev = "png", dpi = 220)
